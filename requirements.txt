@@ -1,0 +1,8 @@
+# Hosting-botasyncio
+requests
+gTTS
+uvloop
+yt-dlp
+transformers
+torch
+Telethon
