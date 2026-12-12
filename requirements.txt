@@ -1,8 +1,8 @@
-# Hosting-botasyncio
+python-telegram-bot
+flask
 requests
-gTTS
-uvloop
-yt-dlp
-transformers
-torch
-Telethon
+httpx
+aiohttp
+pillow
+python-dotenv
+pytz
