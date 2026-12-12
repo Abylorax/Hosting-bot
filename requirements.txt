@@ -6,3 +6,4 @@ aiohttp
 pillow
 python-dotenv
 pytz
+gTTS
